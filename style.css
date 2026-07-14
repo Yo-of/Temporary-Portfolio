@@ -635,3 +635,31 @@ footer span {
     text-align: center;
   }
 }
+
+/* HERO PHOTO */
+.hero-photo {
+  position: absolute;
+  right: 7rem;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 310px;
+  height: 310px;
+}
+.hero-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  border-radius: 50%;
+  border: 1px solid var(--border2);
+  filter: grayscale(20%);
+  display: block;
+}
+@media (max-width: 768px) {
+  .hero-photo {
+    position: static;
+    width: 140px;
+    height: 140px;
+    margin-top: 2rem;
+  }
+}
